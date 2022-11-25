@@ -87,4 +87,8 @@
 2. You should now hear "Battle 1" by Yasunori Mitsuda!
 
 **# [ADVANCED]**
+WIP. But you'll notice the song doesn't loop properly. You can review this guide for understanding how to loop files. https://rpgmaker.net/tutorials/1341/
+You can use goooats fork of FFXIVExplorer and use the SCD converter there. But the loop samples are off by about 1.5% on either side so there is a lot of troubleshooting, testing, and bullshit you would have to go through just to make a properly looping file. My mod took me 3 minutes to get the file injected, and then another hour fighting with the converter to get it to loop right. 
+
+The converter present in FFXIVVoicePackCreator is just a straight port, so it has the same flaws. It's really a lot of unnecessary trial and error unfortunately. 
 # [TIPS AND TRICKS]
