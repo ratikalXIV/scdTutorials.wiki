@@ -39,7 +39,7 @@
 3. For "mediaSelection", click Select and browse to the .ogg file.
 4. For "outputSelection", click Select and browse to where you want to save the scd. To make this easier, save it to the same folder we created in the step above. Let's call it "song.scd"
 5. For File Type, click the dropdown and select "OGG (Used Strictly For Background Music)"
-6. Leave Loop Start (Samples) at 0
+6. Input Loop Start (Samples) at 1
 7. Put in the number of samples we got in "Loop End (Samples)"
 8. Put in the number of samples we got in "Number of Samples"
 
