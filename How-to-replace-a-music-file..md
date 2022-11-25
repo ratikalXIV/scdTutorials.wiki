@@ -18,7 +18,18 @@
 ![image](https://user-images.githubusercontent.com/10054535/203886859-98af000a-1df9-488d-9743-99bac7871cc2.png)
 4. Next, right click on an empty space in the folder, go down to "New" then select "Folder". You can name this folder whatever, but for this example, name it "music"
 ![image](https://user-images.githubusercontent.com/10054535/203887534-7ac4b86f-5525-4114-a3c7-86e7436ce2db.png)
-5. Double-click on this folder to open it, and keep it open for now. Our next step will be to convert 
+5. Double-click on this folder to open it, and keep it open for now. Our next step will be to convert the ogg file to a file that FFXIV can recognize, an scd.
+## Converting the ogg to SCD
+1. Download and install [FFXIVVoicePackCreator](https://github.com/Sebane1/FFXIVVoicePackCreator/releases/tag/v0.0.1.0). Once you've extracted it, click on FFXIVVoicePackCreator.exe
+2. Go to Tools > Create Standalone SCD
+![image](https://user-images.githubusercontent.com/10054535/203888503-465cd2bf-f078-4df2-b13e-1d5fa5f06073.png)
+3. For "mediaSelection", click Select and browse to the .ogg file.
+4. For "outputSelection", click Select and browse to where you want to save the scd. To make this easier, save it to the same folder we created in the step above. Let's call it "song.scd"
+5. For File Type, click the dropdown and select "OGG (Used Strictly For Background Music)"
+6. Leave samples as they are for now. Click Generate.
+![image](https://user-images.githubusercontent.com/10054535/203888838-806d913d-918b-4c8b-bb77-39dee31ac3fd.png)
+7. The app should now be converting your .ogg file to an .scd file to your mod directory. If all goes well, you should see "song.scd" in your "Penumbra\chrono\music\" folder.
+8. Now, we will go back to the game and configure our mod to use this .scd file.
 
 # [ADVANCED]
 # [TIPS AND TRICKS]
