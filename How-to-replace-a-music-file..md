@@ -39,5 +39,28 @@
 3. We are now going to use both [Sound Filter](https://git.anna.lgbt/ascclemens/SoundFilter) and [Orchestrion Plugin](https://github.com/lmcintyre/OrchestrionPlugin) to figure out which scd we are going to be replacing.
 > Essentially what Penumbra is doing is "redirecting" files in FFXIV. When FFXIV plays a song, it looks toward a certain directory in it's code to load that specific scd file. However, when this mod is properly setup, Penumbra will instead redirect FFXIV to play our file instead.
 4. Since this is a battle theme, let's replace some battle music! Open up both Orchestrion (type "/porch" in game) and Sound Filter (type "/soundfilter" in game) and bring them side to side.
-# [ADVANCED]
+![image](https://user-images.githubusercontent.com/10054535/203890488-2f0cbc2f-e2dc-4e0a-ab58-871de1880e9e.png)
+5. Let's focus on the Endwalker area. Let's replace the battle theme in Thavnair. Search for "Unbowed" and look for the one that states it plays in Thavnair.
+![image](https://user-images.githubusercontent.com/10054535/203890600-10a6e684-555a-4dc3-bbda-72eaf4649ebc.png)
+6. Before we play it, go to the Sound Filter window and check the box **Show sound log window**. This will bring a Sound log window.
+![image](https://user-images.githubusercontent.com/10054535/203890737-8cfeb45e-d740-4ae2-9c41-5366733e90fd.png)
+7. When you click **Enable logging**, it will log every .scd being played currently. It would help to be in a more "quiet" place like Amh Araeng or even your house. But, we can also just search through the log as well. Go ahead and click **Enable logging.**
+8. On the Orchestrion plugin, Play "866 - Unbowed". Wait until you actually start hearing it, and then you can unclick Enable logging. In this case, you want to look for **music/ex4/bgm_ex4_field_thav_battle.scd/0**. This is the scd file we will have be redirected. Copy this down somewhere by clicking the papers looking button next to the path.
+![image](https://user-images.githubusercontent.com/10054535/203891241-451e292e-4b08-413a-bec8-b1f9a9ab42bb.png)
+9. On the Orchestrion plugin, Stop "866 - Unbowed". For later testing purposes, play two random songs to get Unbowed out of the game's memory. 
+## Making the redirection
+1. Back on the Advanced Editing window, paste the path that we got from the previous section into the box that says "Add New Path...". Remove the /0 from the end.
+![image](https://user-images.githubusercontent.com/10054535/203891857-c9f80ccf-d507-4975-a7bb-9f50766a2132.png)
+2. Hit enter. Afterwards, the "music\song.scd" text should turn green. Hit Apply Changes
+  * NOTE: You may need to temporarily rename this file to get it accept the changes first, and then change it back to the original. This bit can be a little finnicky.
+![image](https://user-images.githubusercontent.com/10054535/203892218-1c16805b-563b-4f2c-b147-e0a35cb0f5c9.png)
+3. I don't know if this step is necessary but I always do it anyways for good measure. Go back to Penumbra and click "Reload Mod"
+![image](https://user-images.githubusercontent.com/10054535/203892392-88869116-8eb5-4ef5-a298-260236aee498.png)
+## Testing the change!
+1. Finally, we can see if our hard work will pay off. MAKE SURE THE MOD IS ENABLED. There's two ways we can about doing this.
+  1. Making FFXIV play the sound naturally by going into battle in Thavnair
+  2. Replaying the same song we did in the steps above in Orchestrion.
+2. You should now hear "Battle 1" by Yasunori Mitsuda!
+
+**# [ADVANCED]**
 # [TIPS AND TRICKS]
