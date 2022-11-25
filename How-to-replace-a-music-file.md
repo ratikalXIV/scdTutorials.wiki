@@ -39,9 +39,11 @@
 3. For "mediaSelection", click Select and browse to the .ogg file.
 4. For "outputSelection", click Select and browse to where you want to save the scd. To make this easier, save it to the same folder we created in the step above. Let's call it "song.scd"
 5. For File Type, click the dropdown and select "OGG (Used Strictly For Background Music)"
-6. Input your sample size in "Number of Samples" Leave the other two at 0 for the moment. Click Generate.
+6. Leave Loop Start (Samples) at 0
+7. Put in the number of samples we got in "Loop End (Samples)"
+8. Put in the number of samples we got in "Number of Samples"
 
-![image](https://user-images.githubusercontent.com/10054535/203895132-8473514f-d5b9-49a9-abcd-93a853596e7f.png)
+![image](https://user-images.githubusercontent.com/10054535/203895987-99103b0d-1224-4286-b0d9-8aa7a17d6ee6.png)
 7. The app should now be converting your .ogg file to an .scd file to your mod directory. If all goes well, you should see "song.scd" in your "Penumbra\chrono\music\" folder.
 8. Now, we will go back to the game and configure our mod to use this .scd file.
 ## Configuring our mod
