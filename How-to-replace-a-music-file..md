@@ -30,6 +30,14 @@
 ![image](https://user-images.githubusercontent.com/10054535/203888838-806d913d-918b-4c8b-bb77-39dee31ac3fd.png)
 7. The app should now be converting your .ogg file to an .scd file to your mod directory. If all goes well, you should see "song.scd" in your "Penumbra\chrono\music\" folder.
 8. Now, we will go back to the game and configure our mod to use this .scd file.
+## Configuring our mod
+1. First things first, MAKE SURE THE MOD IS ENABLED.
 
+![image](https://user-images.githubusercontent.com/10054535/203889350-71511924-9e3e-4386-88fb-9e2d350b10ab.png)
+2. Now, click on the Advanced Editing tab, a new window will pop up. You should see our "music\song.scd" in orange text.
+![image](https://user-images.githubusercontent.com/10054535/203889503-6ba5ac1c-00f7-4f5a-b65f-44cdaf5fe37f.png)
+3. We are now going to use both [Sound Filter](https://git.anna.lgbt/ascclemens/SoundFilter) and [Orchestrion Plugin](https://github.com/lmcintyre/OrchestrionPlugin) to figure out which scd we are going to be replacing.
+> Essentially what Penumbra is doing is "redirecting" files in FFXIV. When FFXIV plays a song, it looks toward a certain directory in it's code to load that specific scd file. However, when this mod is properly setup, Penumbra will instead redirect FFXIV to play our file instead.
+4. Since this is a battle theme, let's replace some battle music! Open up both Orchestrion (type "/porch" in game) and Sound Filter (type "/soundfilter" in game) and bring them side to side.
 # [ADVANCED]
 # [TIPS AND TRICKS]
